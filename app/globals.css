@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@theme inline {
+  --color-navy: #0b1d36;
+  --color-gold: #d4af6a;
+  --color-cream: #faf8f5;
+  --color-white: #ffffff;
+  --color-background: var(--color-cream);
+  --color-foreground: var(--color-navy);
+  --font-serif: var(--font-playfair-display), 'Playfair Display', Georgia, serif;
+  --font-sans: var(--font-plus-jakarta-sans), 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+}
